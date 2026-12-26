@@ -67,7 +67,7 @@
     "wrangler": "4.174.0"
   },
   "optionalDependencies": {
-    "renovate": "44.264.1"
+    "renovate": "45.49.7"
   },
   "packageManager": "npm@12.2.3",
   "engines": {
