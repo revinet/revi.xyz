@@ -60,7 +60,7 @@
     "jshint": "2.13.6",
     "markdownlint-cli2": "0.24.2",
     "prettier": "3.10.3",
-    "stylelint": "16.26.1",
+    "stylelint": "18.3.0",
     "stylelint-config-standard": "39.0.1",
     "turbo": "2.11.16",
     "typescript": "5.9.3",
